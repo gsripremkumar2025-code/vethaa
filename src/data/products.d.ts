@@ -1,0 +1,22 @@
+export type Product = {
+  id: string;
+  name: string;
+  category: string;
+  price: number;
+  originalPrice: number;
+  size: string;
+  rating: number;
+  reviews: number;
+  image: string;
+  description: string;
+  available: boolean;
+  badge: string | null;
+  sizes: string[];
+  popularity: number;
+};
+export type Category = { name: string; slug: string; image: string };
+export const dairyCollectionImage: string;
+export const categories: Category[];
+export const products: Product[];
+export function money(value: number): string;
+export function findProduct(id: string): Product | undefined;
