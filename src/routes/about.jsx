@@ -59,7 +59,7 @@ function About() {
           </p>
           <Button asChild className="mt-5">
             <Link to="/products" search={{ q: "", category: "all" }}>
-              Explore Our Dairy
+              Explore Our 
             </Link>
           </Button>
         </div>
